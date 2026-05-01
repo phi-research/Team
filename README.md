@@ -49,7 +49,7 @@ Usman works at the intersection of **artificial intelligence, remote sensing, an
 - *Mending of Spatio-Temporal Dependencies in Block Adjacency Matrix* — Book chapter, 2026.
 - *Evaluation of plant-based indoor air purification in urban environments in Pakistan* — Preprint, 2026.
 - *Data-Driven Approach to Assess and Identify Gaps in Healthcare Set-up in South Asia* — **Communications in Computer and Information Science** (Springer), 2026.
-- See also the lab's earlier brick-kiln detection work in [`phi-research/papers`](https://github.com/phi-research/papers): Tiny-Inception-ResNet-v2 ([arXiv:1907.05552](https://arxiv.org/abs/1907.05552)) and [Kiln-Net](https://ieeexplore.ieee.org/document/9115879) (IEEE J-STARS 2020).
+- See also the lab's earlier brick-kiln detection work in [`phi-research/models`](https://github.com/phi-research/models): Tiny-Inception-ResNet-v2 ([arXiv:1907.05552](https://arxiv.org/abs/1907.05552)) and [Kiln-Net](https://ieeexplore.ieee.org/document/9115879) (IEEE J-STARS 2020).
 
 ---
 
