@@ -1,0 +1,17 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local working drafts
+drafts/
+working/
+
+# Secrets
+.env
+.env.local
+*.pem
+credentials.json
